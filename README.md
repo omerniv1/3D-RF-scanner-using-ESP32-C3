@@ -18,6 +18,7 @@ The system uses a **Distributed Host-Client Model** designed to eliminate hardwa
 * **arduino-esp32 Core (Espressif Systems):** `https://github.com/espressif/arduino-esp32`
     * *Board Manager Index Used:* `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json`
 * **esptool.py (Bootloader Utility):** `https://github.com/espressif/esptool`
+* **ESP32 3D Printed Case:** https://www.printables.com/model/1726412-case-for-esp32-c3-super-mini-w-antenna-and-wall-mo
 
 ### Host Operating System & Sandbox Utilities
 * **Arduino IDE (Flatpak App Deployment):** `https://flathub.org/apps/cc.arduino.arduinoide`
@@ -29,7 +30,7 @@ The system uses a **Distributed Host-Client Model** designed to eliminate hardwa
 
 ---
 
-## 🔧 Installation & Host Preparation
+##  Installation & Host Preparation
 
 ### 1. Fedora Serial Interface Permissions
 By default, Linux restricts access to raw character devices. Grant your user group permissions and punch a hole through the Flatpak sandbox environment:
