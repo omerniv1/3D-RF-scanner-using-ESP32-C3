@@ -41,3 +41,9 @@ sudo usermod -aG dialout $USER
 
 # Override Flatpak sandbox restrictions for the Arduino IDE
 flatpak override --user --device=all cc.arduino.arduinoide
+
+## Usage
+
+```bash
+python3 main.py
+```
