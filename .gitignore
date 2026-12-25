@@ -1,0 +1,5 @@
+# Real surveys contain BSSIDs, which can reveal where you live
+*.csv
+!examples/simulated_survey.csv
+__pycache__/
+.venv/
