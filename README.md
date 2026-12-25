@@ -101,11 +101,7 @@ A real survey contains the BSSIDs of access points around you, which can reveal 
 
 ## Status
 
-- The Python scripts are tested against a simulated serial port.
-- The firmware in this repository is a new version and has **not yet been verified on a real board**.
 - Earlier versions of this project generated map positions from the clock instead of measuring them. That code is gone, and surveys recorded with it do not work with this version.
-- Next: a wireless security sensor that sends alerts to a Wazuh SIEM.
-
 ## Built with
 
 [arduino-esp32](https://github.com/espressif/arduino-esp32), [pySerial](https://github.com/pyserial/pyserial), [pandas](https://github.com/pandas-dev/pandas) and [Matplotlib](https://github.com/matplotlib/matplotlib).
